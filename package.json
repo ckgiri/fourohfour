@@ -1,0 +1,73 @@
+{
+  "name": "fourohfour",
+  "version": "1.0.0",
+  "description": "HTTP status codes as typed constants (Status.NOT_FOUND is the type 404), RFC 9110 reason phrases, lookups, predicates like isRetryable, and an HttpError that serializes to RFC 9457 problem+json. Tree-shakeable, zero dependencies.",
+  "keywords": [
+    "http",
+    "status",
+    "status-code",
+    "status-codes",
+    "http-status",
+    "http-status-codes",
+    "statuses",
+    "reason-phrase",
+    "status-text",
+    "rfc9110",
+    "rfc9457",
+    "problem-details",
+    "problem-json",
+    "http-error",
+    "http-errors",
+    "error",
+    "404",
+    "constants",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "ckgiri",
+  "homepage": "https://github.com/ckgiri/fourohfour#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/fourohfour.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ckgiri/fourohfour/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
