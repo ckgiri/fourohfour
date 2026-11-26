@@ -1,6 +1,6 @@
 {
   "name": "fourohfour",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "HTTP status codes as typed constants (Status.NOT_FOUND is the type 404), RFC 9110 reason phrases, lookups, predicates like isRetryable, and an HttpError that serializes to RFC 9457 problem+json. Tree-shakeable, zero dependencies.",
   "keywords": [
     "http",
